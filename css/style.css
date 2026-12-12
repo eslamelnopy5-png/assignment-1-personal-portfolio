@@ -1,0 +1,187 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color:rgb(244, 247, 251)
+
+}
+.container{
+    width: 85%;
+    margin: 0% auto;
+}
+.clear-fix{
+        clear: both;
+}
+/* start card head*/
+#card-head .card{
+    text-align: center;
+    
+}
+#card-head .card .inner{
+    background-color: rgb(24, 72, 123);
+    padding: 30px;
+    border-radius: 13px;
+    
+}
+#card-head .card .demo{
+    color:white;
+}
+#card-head .card .demo1{
+    color:rgb(185, 220, 247);
+}
+#card-head .card .demo2{
+    background-color:rgb(42, 86, 133) ;
+    color: aliceblue;
+    margin: 5px;
+    border-radius: 30px;
+    padding: 13px;
+}
+/*end card head*/
+/*start card about*/  
+#card-about .card .inner{
+    background-color: white;
+    border-radius: 13px;
+    margin: 20px 0;
+    padding: 20px;
+    overflow: hidden;    
+}
+#card-about .card img{
+    
+    width: 15%;
+    border-radius: 50%;
+    float: left;
+    margin-right: 30px;
+    
+}
+#card-about .card h2{
+    color: rgb(11, 61, 115);
+}
+span{
+    color:blue;
+}
+#card-about .card .s{
+     background-color:rgb(42, 86, 133) ;
+    color: aliceblue;
+    margin: 5px;
+    border-radius: 10px;
+    padding: 13px;
+}
+/*end card about*/
+/*start card skills */ 
+#card-skills .bigcard{
+    background-color: white;
+    border-radius: 13px;
+    padding: 15px;
+}
+#card-skills .bigcard h2{
+    color:rgb(11,61,115);
+}
+#card-skills .bigcard p{
+    color: rgb(81, 105, 127);
+}
+
+#card-skills .bigcard .card .inner{
+    background-colo:rgb(253, 254, 255);   
+} 
+#card-skills .bigcard .card{
+    float: left;
+    width: 22%;
+    padding:10px;
+    border:1px solid rgb(220, 238, 255);
+    border-radius: 13px;
+    margin: 12px;
+}
+#card-skills .bigcard .card h3{
+    color:rgb(11, 101, 177);
+}
+#card-skills .bigcard .card p{
+    color: rgb(81, 105, 127); 
+}
+/* end card skills */
+/* start card experience */
+#card-experience .bigcard  .inner{
+padding: 30px;   
+}
+#card-experience .bigcard{
+    border-radius: 13px;
+    background-color: white;
+    margin: 20px 0;
+}
+#card-experience .bigcard h2{
+    color:rgb(11,61,115);
+}
+#card-experience .bigcard .card {
+    
+    border-left: 4px solid rgb(11, 101, 173);
+    border-radius: 12px;
+    background-color: rgb(248, 250, 252);
+    padding: 20px;
+    margin-top: 20px;
+}
+#card-experience .bigcard .card .card-header h3{
+    margin-top: 8px;
+    color: rgb(30, 41, 59);
+}
+#card-experience .bigcard .card .card-header .color{
+    color: rgb(11, 101, 173);
+}
+#card-experience .bigcard .card .card-header p{
+    color: rgb(68, 97, 140);
+}
+#card-experience .bigcard .card p{
+    color:rgb(68, 97, 140) ;
+}
+#card-experience .bigcard .card .card-header .cardimg{
+    float: left;
+    margin-right: 20px;
+    padding: 10px;
+    background-color: white;
+    border: 2px solid rgb(219, 234, 254);
+    border-radius: 15px;
+    margin-bottom: 25px;
+
+}
+#card-experience .bigcard .card .card-header img{
+    width: 55px;
+    display: block;
+}
+/* end card experience */
+/* start card contact me */
+#card-contactme .card {
+    background-color: rgb(24, 72, 123);
+    border-radius: 13px;
+    padding: 10px 20px 40px;
+}
+#card-contactme .card  p {
+    color: white;
+    margin: 33px;
+}
+#card-contactme .card h2{
+    color: white;
+
+}
+#card-contactme .card .d{
+     background-color:rgb(42, 86, 133) ;
+    color: aliceblue;
+    margin: 5px;
+    border-radius: 9px;
+    padding: 13px;
+
+}
+/* end card contactme */
+/* start card end */
+#end .card{
+    background-color: rgb(7, 26, 53);
+    text-align: center;
+    border-radius: 13px;
+    padding: 25px;
+    margin: 20px 0;
+    
+}
+#end .card p{
+    color: white;
+}
+#end .card .c{
+    color:rgb(123, 200, 255);
+}
+/* end card end */
